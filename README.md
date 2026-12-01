@@ -87,7 +87,7 @@ STEP 5:
 <img width="550" height="593" alt="Screenshot 2026-12-01 212322" src="https://github.com/user-attachments/assets/7f40fe15-5491-48f2-a985-f5dee3e2de49" />
 
 
-<img width="550" height="593" alt="Screenshot 2026-12-01 212322" src="https://github.com/user-attachments/assets/a67ab327-316c-445a-9bf1-503c5c51649a" />
+<img width="1007" height="707" alt="Screenshot 2026-12-01 190757" src="https://github.com/user-attachments/assets/79039c5d-2a8f-4076-ab98-c847c720b165" />
 
 
 
